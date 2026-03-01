@@ -25,7 +25,7 @@ public class EmployeeController {
     }
 
     @GetMapping("/all")
-    @PreAuthorize("hasAuthority('EMPLOYEE_VIEW')")
+    @PreAuthorize("hasAuthority('HR_VIEW')")
     public List<EmployeeResponse> getAllEmployees() {
         return employeeService.getAllEmployees();
     }
